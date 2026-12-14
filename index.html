@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d12">
+<title>DEAD AIR — Station Kestrel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="view" aria-label="First-person game view"></canvas>
+  <div id="grain"></div>
+  <header><span>KESTREL / ORBITAL RELAY 09</span><span id="clock">02:17:04</span></header>
+  <section id="hud">
+    <div id="chapter">CHAPTER 01 · THE QUIET</div>
+    <div id="objective"></div>
+    <div id="clues"></div>
+    <div id="hint"></div>
+  </section>
+  <div id="crosshair"><i></i><b></b></div>
+  <aside id="tools">
+    <button id="save" title="Download save">SAVE</button>
+    <button id="load" title="Import save">LOAD</button>
+    <input id="file" type="file" accept=".json,application/json" hidden>
+    <button id="sound" title="Toggle sound">SOUND ON</button>
+  </aside>
+  <section id="dialog" class="hidden" aria-live="polite">
+    <small id="dialog-tag">RECOVERED TRANSMISSION</small>
+    <h1 id="dialog-title"></h1><p id="dialog-text"></p>
+    <div id="choices"></div>
+    <button id="close-dialog">CONTINUE <span>↵</span></button>
+  </section>
+  <section id="intro" class="panel">
+    <div class="eyebrow">A SIGNAL INVESTIGATION</div>
+    <h1>DEAD<br><em>AIR</em></h1>
+    <p>Station Kestrel went silent at 02:17. You are the first person to answer its distress call in eleven years.</p>
+    <button id="start">ENTER THE STATION <span>↵</span></button>
+    <div class="controls">W A S D MOVE <b>·</b> MOUSE LOOK / ARROWS FALLBACK <b>·</b> E INTERACT <b>·</b> ESC RELEASE</div>
+    <div class="fine">Headphones recommended. No signal is ever truly alone.</div>
+  </section>
+  <footer><span>FIELD RECORDER <b id="status">STANDBY</b></span><span>WASD / MOUSE <b>·</b> E INTERACT</span></footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

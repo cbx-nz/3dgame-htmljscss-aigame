@@ -1,0 +1,21 @@
+Build a 3D game using only vanilla HTML, CSS, and JavaScript (only built-in browser APIs—no external libraries, frameworks, CDNs, or WebGL/Three.js; render into a 2D `<canvas>` `ImageData` pixel framebuffer). Keep total lines across ALL code and non-coding/data files strictly under 3,000 lines total. Write compact, high-density code (minimize blank lines, avoid verbose boilerplate, keep functions tight and clear).
+
+Core Requirements:
+1. Software 3D Renderer:
+   - Custom 3D math (vec3, mat4, camera yaw/pitch, frustum/near-plane clipping), software rasterizer writing directly to a `<canvas>` pixel buffer, Z-buffer, flat/Lambertian shading, simple procedural/patterned walls/floors, and crisp HUD/text overlay.
+   - First-person movement (WASD + Pointer Lock mouse look with keyboard fallback), collision against map geometry, and interactive objectives/triggers.
+
+2. In-Depth Story & Progression:
+   - Create an atmospheric mystery/sci-fi or survival-investigation story with multi-stage progression, environmental clues/logs, terminal/NPC dialogue beats, and multiple endings or clear narrative resolution.
+   - Support save/load using a lightweight downloadable/importable save file (plus optional `localStorage` quick-save) storing current chapter/map, player state, story flags/clues found, and stats.
+
+3. Music & Sound (Built-In Browser Audio / Pattern Data):
+   - Include dynamic background music and basic SFX (footsteps, interactions, alerts) synthesized via the built-in Web Audio API from compact text/array note patterns (unlocked cleanly on first user gesture, with a mute toggle) so there are zero external audio dependencies.
+
+4. Map & Data Files:
+   - Include `index.html`, compact CSS/JS, and optional small external data files (e.g., `.map`, `.txt`, `.dat` for levels, story logs, and music patterns—loaded via `fetch` with an inline fallback so it still works when opened directly via `file://`), plus a brief `README.md`.
+
+Constraints & Style:
+- Total lines across ALL files in the project must be <= 3,000 lines.
+- Dense formatting: single blank line only between major sections/functions where helpful; compact struct/object, loop, and math layouts without sacrificing readability or stability.
+- Zero third-party dependencies, zero external URLs/fonts/assets, and zero build step required. Provide exact instructions to open/run it locally.
